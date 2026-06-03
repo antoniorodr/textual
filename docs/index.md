@@ -178,6 +178,18 @@ An easy, fast, and beautiful database client for the terminal.
 </a>
 </div>
 
+## Cronboard
+
+A terminal-based dashboard for managing cron jobs locally and on servers.
+
+[Cronboard website](https://cronboard.dev/)
+
+<div>
+<a href="https://cronboard.dev/">
+--8<-- "docs/images/screenshots/Cronboard.svg"
+</a>
+</div>
+
 
 
 ---
